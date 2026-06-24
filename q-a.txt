@@ -1,0 +1,28 @@
+1. Pourquoi l'exécution d'un smart contract est-elle déterministe et répliquée sur tous les nœuds ? 
+En quoi cela explique-t-il qu'un contrat ne puisse pas, par lui-même, connaître une donnée du monde réel (taux de change, météo, hasard) ?
+
+Un smart contract est déterministe car tout les noeuds doivent et obtiendrons le même résultat à partir des mêmes données.
+C'est d'ailleurs pour cette raison qu'il ne puise pas les données lui-même car entre chaque noeuds (chaque execution) les données pourraient être différentes donc des résultats différents.
+
+
+2. Lorsqu'un spectateur achète un billet, sa transaction est signée. 
+Expliquez brièvement le rôle de la signature et de la clé privée, et comment le réseau vérifie qui est l'émetteur sans connaître la clé privée.
+
+La clé privé sert à autoriser la transaction et la signature prouve que la transaction viens bien du commanditaire.
+Avec la signature et les données de transactions ont peux vérifier avec les données public du commanditaire et donc savoir si c'est bien l'émetteur.
+
+
+3. Pourquoi le billet de ce sujet relève-t-il d'un standard de tokens uniques plutôt que d'un standard de tokens interchangeables ? 
+Donnez un cas d'usage où le second serait pertinent à la place.
+
+On utilise des tokens uniques car chaque billet est unnique.
+Les tokens interchangeables sont intéraissant quand les élements sont identique comme pour une monnaie dans une plateforme.
+
+
+4. Citez deux vulnérabilités étudiées en formation qui menacent ce système, et expliquez précisément comment votre code s'en protège.
+
+
+
+
+5. Donnez deux décisions concrètes que vous avez prises dans votre code pour réduire le coût en gas, et expliquez pourquoi elles fonctionnent.
+
