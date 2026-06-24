@@ -21,8 +21,13 @@ Les tokens interchangeables sont intéraissant quand les élements sont identiqu
 
 4. Citez deux vulnérabilités étudiées en formation qui menacent ce système, et expliquez précisément comment votre code s'en protège.
 
+    1_ Rappel de contract alors que le dernier est encore en execution. 
+    Mise en place de pendingWithdrawals[msg.sender] = 0, cela permet de bloquer l'appel si jamais il est fait pendant l'execution du précédent.
 
+    2_ Mauvaises données externes.
+    Mise en place de plusieurs conditions dans la fonction currentPrice.
 
 
 5. Donnez deux décisions concrètes que vous avez prises dans votre code pour réduire le coût en gas, et expliquez pourquoi elles fonctionnent.
 
+La variable oracleSclae est calculé une fois puis stocké pour ses réutilisations.
