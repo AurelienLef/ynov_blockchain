@@ -27,6 +27,7 @@ contract MockPrice is IPrice {
         _startedAt = startedAt;
         _updatedAt = updatedAt;
         _decimals = dec;
+        _answeredInRound = 1;
     }
 
     function setAnswer(int256 answer, uint256 updated) external {
